@@ -1,0 +1,16 @@
+# Secrets and Credentials
+config.toml
+.env
+*.json
+!body/config.json  # Keep the structure, but we will use variables
+
+# Data and Logs
+data/
+logs/
+bin/
+obj/
+
+# Python environment
+__pycache__/
+env/
+venv/
